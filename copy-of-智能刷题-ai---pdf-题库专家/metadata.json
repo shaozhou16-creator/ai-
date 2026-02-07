@@ -1,0 +1,5 @@
+{
+  "name": "Copy of 智能刷题 AI - PDF 题库专家",
+  "description": "一款高端刷题平台，利用 Gemini AI 从上传的 PDF 文件中提取、优化题目，并为每一个答案提供深度 AI 解析。",
+  "requestFramePermissions": []
+}
